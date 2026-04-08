@@ -1,0 +1,33 @@
+# ML Model specific gitignore
+
+# Datasets (NEVER commit these - too large)
+data/datasets/
+data/processed/
+data/features/
+
+# Model files (large)
+saved_models/*.h5
+saved_models/*.tflite
+saved_models/logs/
+saved_models/training.log
+saved_models/training_history.png
+saved_models/metrics.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

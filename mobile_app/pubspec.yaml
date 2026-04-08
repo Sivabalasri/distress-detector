@@ -1,0 +1,78 @@
+name: critical_situation_detector
+description: "Critical Situation Detection Mobile App"
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+  flutter: ">=3.13.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  material_design_icons_flutter: ^7.0.7296
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Networking
+  dio: ^5.3.4
+  socket_io_client: ^2.0.3+1
+  
+  # Audio Recording & Playback
+  audioplayers: ^6.5.1
+  permission_handler: ^11.1.0
+  record: ^5.0.4
+  just_audio: ^0.9.35
+  
+  # Location Services
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # Firebase Services (minimal for now)
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.8
+  
+  # Notifications
+  flutter_local_notifications: ^16.3.0
+  
+  # Background Services
+  workmanager: ^0.5.2
+  wakelock_plus: ^1.2.8
+  flutter_background_service: ^5.0.5
+  flutter_background_service_android: ^6.2.0
+  flutter_background_service_ios: ^5.0.2
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+  
+  # Speech Recognition
+  speech_to_text: ^6.6.0
+
+  # Utilities
+  uuid: ^4.2.1
+  path: ^1.8.3
+  url_launcher: ^6.2.2
+  intl: ^0.19.0
+  
+  # File Operations
+  file_picker: ^6.1.1
+  image_picker: ^1.0.4
+  
+  # Animation
+  animated_text_kit: ^4.2.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
